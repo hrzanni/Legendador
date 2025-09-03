@@ -3,6 +3,11 @@ from dotenv import load_dotenv
 from pydub import AudioSegment
 
 def legendar(arquivo_video, contexto):
+    """
+    Função que recebe um vídeo (ou áudio), extrai o áudio e gera a legenda em formato .srt
+    usando o modelo Whisper da OpenAI.
+    """
+
     extensao_arquivo = arquivo_video.name.split(".")[1]
     audio = AudioSegment.from_file(file=arquivo_video, format=extensao_arquivo)
 

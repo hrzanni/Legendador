@@ -2,6 +2,12 @@ from legendador import legendar
 import streamlit as st
 
 def app():
+    """
+    Aplicativo Streamlit para gerar legendas automaticamente a partir de vídeos (.mp4)
+    ou áudios (.mp3). O usuário pode fornecer um contexto para melhorar a precisão
+    da transcrição.
+    """
+    
     st.header("Legendador", divider=True)
     st.markdown("#### Gere a legenda de qualquer vídeo ou áudio automaticamente")
 
