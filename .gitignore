@@ -12,4 +12,11 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
+# Arquivos de mídia
+*.mp3
+*.mp4
+
+# Legendas
+*.srt
+
 
